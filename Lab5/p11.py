@@ -1,0 +1,5 @@
+n = input(int)
+m = input(int)
+y = input(int)
+x = input(int)
+print (min(x, y))
